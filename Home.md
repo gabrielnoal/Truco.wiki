@@ -1,8 +1,6 @@
 **Manual do Usuário**
 
 
-    0Ojogodetrucocriadoémuitosimplesefuncionadaseguinteforma:ojogorodanoprópriocomputadoreserájogadopor2pessoas.Para iniciá-loésóclicarnobotãojogardateladeinício.Assim,mostrarásimplesmenteumbaralho"de costas",ou seja,semmostrarnenhuma carta.Aoclicarnele,ojogoseiniciaráeumdosjogadoresverásuas3cartas,podendo,aoclicarnasprópriascartas, escolherqualdelasjogar.Alémdisso,comoojogonormal,estejogadorpode pedirtrucoclicandonobotãoaoladodascartasdomesmo.Dessemodo,arespostadooutrojogadorpodeseraceitaro truco,pedir6,ousimplesmentenãoaceitarclicandonosbotõesaoladodascartasseguindoestemesmomecanismo. Portanto,ojogotornou-semuitoauto-explicativoapósasalteraçõesfinaisqueseriamessesbotõesnaprópriatelade jogo.Quandoojogoacaba,umatelapretaaparecerádizendoqualdosjogadoresvenceu.0
-
 **Manual de Truco**
 <http://www.jogatina.com/regras-como-jogar-truco.html>
 
@@ -11,7 +9,7 @@
 As únicas mudanças em relação as regras são: número de jogadores, esconder as cartas e quando ocorre empate.
 
 **Número de jogadores:**
-   No nosso jogo, há apenas dois jogaodores.
+   No nosso jogo, há apenas dois jogadores.
 
 
 **Esconder as cartas**
