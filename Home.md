@@ -1,5 +1,11 @@
 **Manual do Usuário**
-
+O jogo de truco criado é muito simples e funciona da seguinte forma:o jogo roda no próprio computador e será jogado por 2 pessoas.Para
+iniciá-lo é só clicar no botão jogar da tela de início. Assim, mostrará simplesmente um baralho "de costas", ou seja, sem mostrar nenhuma
+carta. Ao clicar nele, o jogo se iniciará e um dos jogadores verá suas 3 cartas, podendo, ao clicar nas próprias cartas, escolher qual 
+delas jogar. Além disso, como o jogo normal, este jogador pode pedir truco clicando no botão ao lado das cartas do mesmo. Desse modo, a 
+resposta do outro jogador pode ser aceitar o truco, pedir 6, ou simplesmente não aceitar clicando nos botões ao lado das cartas seguinte 
+este mesmo mecanismo. Portanto, o jogo tornou-se muito auto-explicativo após as alterações finais que seriam esses botões na própria tela
+de jogo.
 
 **Manual de Truco**
 <http://www.jogatina.com/regras-como-jogar-truco.html>
