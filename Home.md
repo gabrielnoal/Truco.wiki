@@ -1,4 +1,4 @@
-**Manual do Usuário**
+**Manual do Usuário:**
 O jogo de truco criado é muito simples e funciona da seguinte forma:o jogo roda no próprio computador e será jogado por 2 pessoas.Para
 iniciá-lo é só clicar no botão jogar da tela de início. Assim, mostrará simplesmente um baralho "de costas", ou seja, sem mostrar nenhuma
 carta. Ao clicar nele, o jogo se iniciará e um dos jogadores verá suas 3 cartas, podendo, ao clicar nas próprias cartas, escolher qual 
